@@ -13,8 +13,6 @@ PlayByPostBot provides robust character management features:
 - `/character sheet [char_name]`
 - `/character list`
 - `/character delete [char_name]`
-- `/character export [char_name]`
-- `/character import [.json file]`
 - `/character transfer [char_name] [new_owner]` (GM only)
 - `/character switch [char_name]`
 - `/character setavatar [avatar_url] [char_name]`
