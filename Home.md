@@ -6,4 +6,3 @@ PlayByPostBot is a Discord bot designed to streamline running play-by-post table
 - [Getting Started](Getting-Started)
 - [Features Overview](Features)
 - [Supported RPG Systems](RPG-Systems)
-- [AI Features](AI-Features)
