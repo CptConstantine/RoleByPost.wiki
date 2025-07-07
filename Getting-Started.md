@@ -17,6 +17,6 @@ Follow these quick steps to start using PlayByPostBot immediately:
    - `/character create npc [name] [owner]` for NPCs (GM only).
 
 5. **Start Playing!**  
-   Use `/scene create [name]` to create your first scene and start your adventure.
+   See narration instructions for how to speak and narrate as your characters.
 
 For detailed instructions, see [Installation](Installation) and [Basic Configuration](Basic-Configuration).
