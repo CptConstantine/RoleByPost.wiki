@@ -157,3 +157,38 @@ The initiative tracker displays:
 - **Turn order** (for Generic) or **Last actor** (for Popcorn)
 - **Round number**
 - **Interactive buttons** for turn management
+
+# Channel Management
+
+PlayByPostBot's channel management system helps organize your Discord server for optimal play-by-post gaming.
+
+## Channel Types
+
+### In-Character (IC)
+- **Allows:** Character speech, narration, dice rolls
+- **Restricts:** Administrative commands, setup commands
+
+### Out-of-Character (OOC)
+- **Allows:** All commands except narration
+
+### GM Only
+- Currently a placeholder. Set permissions manually in Discord
+
+### Unrestricted
+- **Allows:** All commands and narration
+
+## Configuration Commands
+
+### Set Channel Type
+```
+/setup channel type [channel] [channel_type]
+```
+- GM only command
+- Choose from: `IC`, `OOC`, `GM Only`, `Unrestricted`
+
+### View Channel Status
+```
+/setup channel status
+```
+- Shows all configured channels
+- Displays current restrictions
