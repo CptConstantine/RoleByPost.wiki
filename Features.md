@@ -192,3 +192,73 @@ PlayByPostBot's channel management system helps organize your Discord server for
 ```
 - Shows all configured channels
 - Displays current restrictions
+
+# Reminders
+
+PlayByPostBot provides comprehensive reminder systems to keep your play-by-post games active and engaging.
+
+## Manual Reminders
+
+### Send Reminder to User
+```
+/reminder send [user] [role] [message] [delay]
+```
+- **user/role** - Who to remind
+- **message** - Custom reminder message
+- **delay** - Time format: `24h`, `2d`, `90m`, or `60` (seconds)
+
+### Set Personal Reminder
+```
+/reminder set [user] [time] [message]
+```
+- Set reminder for yourself or others (GM only)
+- Custom message and timing
+- Delivered via DM
+
+### Examples
+```
+/reminder send @PlayerName "Don't forget to post your character's reaction!" 24h
+/reminder send @Players "Session continues tomorrow" 12h
+/reminder set @GM "Review encounter notes" 2d
+```
+
+## Automatic Reminders
+
+### Configure Auto-Reminders
+```
+/reminder setauto [enabled] [delay]
+```
+- Automatically remind users when mentioned
+- Only triggers if they haven't posted since mention
+- Customizable delay period
+
+### Check Status
+```
+/reminder autostatus
+```
+- View current auto-reminder settings
+- See who's opted out
+- Check delay settings
+
+### User Opt-Out
+```
+/reminder autooptout [opt_out]
+```
+- Players can opt out of automatic reminders
+- Set to `false` to opt back in
+- Personal preference setting
+
+## Time Format Options
+
+### Supported Formats
+- **Seconds:** `60`, `120`, `300`
+- **Minutes:** `30m`, `45m`, `90m`
+- **Hours:** `1h`, `6h`, `24h`
+- **Days:** `1d`, `2d`, `7d`
+
+### Examples
+```
+/reminder send @Player "Time to post!" 2h
+/reminder send @Player "Weekly reminder" 7d
+/reminder send @Player "Quick reminder" 300
+```
