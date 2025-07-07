@@ -1,3 +1,5 @@
+# Quickstart
+
 Follow these quick steps to start using PlayByPostBot immediately:
 
 1. **Invite the Bot**  
