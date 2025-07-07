@@ -50,3 +50,55 @@ PlayByPostBot supports flexible dice rolling:
 - `/roll check [roll_parameters]`
 - `/roll custom`
 - `/roll request [chars_to_roll] [roll_parameters] [difficulty]` (GM only)
+
+# Character Speech and Narration
+
+PlayByPostBot provides immersive character speech and GM narration through special message prefixes.
+
+## Character Speech
+
+### Speaking as Your Active Character
+```
+pc::Your character's message here
+```
+- Uses your currently active character
+- Displays character name and avatar
+- Automatically formatted as character speech
+
+### Speaking as a Specific Character
+```
+pc::Character Name::Message content
+```
+- Speak as any character you control
+- Includes companions and controlled entities
+- Must own or control the character
+
+### Examples
+```
+pc::Hello everyone, I'm ready for adventure!
+pc::Sir Reginald::I draw my sword and charge!
+pc::Fluffy the Cat::*meows menacingly*
+```
+
+## NPC Speech (GM Only)
+
+### Speaking as NPCs
+```
+npc::NPC Name::Message content
+```
+- Speak as any NPC
+- Creates temporary NPC if doesn't exist
+- Uses NPC avatar if available
+
+### Using Aliases
+```
+npc::NPC Name::Alias::Message content
+```
+- Display custom name for this message
+- Useful for disguises or alternate identities
+
+### Examples
+```
+npc::Tavern Keeper::Welcome to the Prancing Pony!
+npc::Mysterious Stranger::Hooded Figure::*whispers* Meet me at midnight...
+```
