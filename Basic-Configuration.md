@@ -51,6 +51,8 @@ After installing PlayByPostBot, follow these steps to configure it for your serv
 
 ## 5. Configure Default Skills (Optional)
 
+If you are using a non-generic system like Fate or Traveller, you can customize the skills that new characters get.
+
 ```
 /setup defaultskills [skill1:0, skill2:0, skill3:1]
 ```
