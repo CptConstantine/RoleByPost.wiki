@@ -102,3 +102,58 @@ npc::NPC Name::Alias::Message content
 npc::Tavern Keeper::Welcome to the Prancing Pony!
 npc::Mysterious Stranger::Hooded Figure::*whispers* Meet me at midnight...
 ```
+
+# Initiative Management
+
+PlayByPostBot supports flexible initiative systems for managing turn order in combat or structured scenes.
+
+## Initiative Types
+
+### Generic Initiative
+- **GM sets the order** manually
+- Turns proceed in that order
+- Start/End Turn buttons notify next participant
+
+### Popcorn Initiative
+- **Each participant picks who goes next**
+- At the end of a round, the last person can pick anyone (including themselves)
+- Promotes dynamic, narrative-focused combat
+
+## Commands
+
+### Starting Initiative
+```
+/initiative start [type] [scene]
+```
+- `type` - `generic` or `popcorn` (uses server default if not specified)
+- `scene` - Optional scene name (uses active scene if not specified)
+
+### Managing Participants
+```
+/initiative add [name]
+/initiative remove [name]
+```
+- Add/remove PCs and NPCs from initiative
+- Names autocomplete from available characters
+
+### Ending Initiative
+```
+/initiative end
+```
+- Ends initiative in the current channel
+- Clears all turn order data
+
+### Configuration
+```
+/initiative default [type]
+```
+- Sets the default initiative type for the server
+- GM only command
+
+## Initiative Interface
+
+The initiative tracker displays:
+- **Current participant** (highlighted)
+- **Turn order** (for Generic) or **Last actor** (for Popcorn)
+- **Round number**
+- **Interactive buttons** for turn management
