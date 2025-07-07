@@ -23,3 +23,11 @@ PlayByPostBot fully supports Fate Core/Condensed/Accelerated:
 - `/fate extra delete [extra_name]`
 - `/fate extra view [extra_name]`
 - `/fate extra list [extra_type]`
+
+# Mongoose Traveller 2e RPG System
+
+Traveller-specific features include:
+
+- Skills and attributes management.
+- Environmental conditions for scenes.
+- Traveller-specific dice rolling and modifiers.
