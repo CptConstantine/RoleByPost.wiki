@@ -84,6 +84,12 @@ Complete reference of all PlayByPostBot commands organized by category.
 ## Dice Rolling Commands
 
 ### Rolling
+
+[params] AKA "roll parameters" is in the following format:
+- modifier1 name:modifier1 value,modifier2 name:modifier2 value,...
+- Entering 'skill' or 'attribute' as the modifier name and the skill or attribute name as the modifier value will tell the system to use the correct skill and/or attribute in the roll.
+- Specific RPG systems expand on this to include other keywords, like 'boon' and 'bane' in Traveller.
+
 | Command | Description | Permission |
 |---------|-------------|------------|
 | `/roll check [params]` | Roll dice for active character | Player |
@@ -112,7 +118,7 @@ Complete reference of all PlayByPostBot commands organized by category.
 | `/reminder autostatus` | Check auto-reminder status | Any |
 | `/reminder autooptout [opt_out]` | Opt out of auto-reminders | Any |
 
-## Story and AI Commands
+## Rules and Recap Commands
 
 ### Story Recaps
 | Command | Description | Permission |
@@ -131,6 +137,11 @@ Complete reference of all PlayByPostBot commands organized by category.
 | `/rules homebrewremove [name]` | Remove homebrew rule | GM |
 
 ## System-Specific Commands
+
+### Traveller
+
+Additional roll parameters for '/roll ...' commands
+- 'Boon' or 'Bane' in the roll parameters will apply the correct logic.
 
 ### Fate System
 | Command | Description | Permission |
@@ -152,7 +163,7 @@ Complete reference of all PlayByPostBot commands organized by category.
 | Prefix | Description | Permission |
 |--------|-------------|------------|
 | `pc::message` | Speak as active character | Owner |
-| `pc::Name::message` | Speak as specific character | Owner |
+| `pc::Name::message` | Speak as specific character/companion | Owner |
 | `npc::Name::message` | Speak as NPC | GM |
 | `npc::Name::Alias::message` | Speak as NPC with alias | GM |
 | `gm::message` | GM narration | GM |
