@@ -29,7 +29,7 @@ For detailed instructions, see [Installation](Installation) and [Basic Configura
 Use this invitation link to add PlayByPostBot to your Discord server:
 
 ```
-https://discord.com/oauth2/authorize?client_id=YOUR_CLIENT_ID&permissions=277025508416&scope=bot%20applications.commands
+https://discord.com/oauth2/authorize?client_id=1379606934470135998&permissions=398291364880&scope=bot%20applications.commands
 ```
 
 **Required Permissions:**
