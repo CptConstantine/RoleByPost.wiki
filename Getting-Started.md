@@ -3,8 +3,7 @@
 Follow these quick steps to start using PlayByPostBot immediately:
 
 1. **Invite the Bot**  
-   Invite PlayByPostBot to your Discord server using the provided invite link.
-   https://discord.com/oauth2/authorize?client_id=1388680438268170350&permissions=398291364880&scope=bot%20applications.commands
+   Invite PlayByPostBot to your Discord server using the provided invite link. https://discord.com/oauth2/authorize?client_id=1379606934470135998&permissions=398291364880&scope=bot%20applications.commands
 
 2. **Set Up Roles**  
    - `/setup gmrole [role]` to set the GM role.
