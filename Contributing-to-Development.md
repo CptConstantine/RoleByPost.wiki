@@ -9,8 +9,8 @@
 
 1. **Clone the repository**
    ```sh
-   git clone https://github.com/CptConstantine/PlayByPostBot.git
-   cd PlayByPostBot
+   git clone https://github.com/CptConstantine/RoleByPost.git
+   cd RoleByPost
    ```
 
 2. **Set up virtual environment**
