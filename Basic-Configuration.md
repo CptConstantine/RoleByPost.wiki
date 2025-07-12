@@ -6,14 +6,14 @@ After installing PlayByPostBot, follow these steps to configure it for your serv
 
 ### GM Role
 ```
-/setup gmrole [role]
+/setup gm-role [role]
 ```
 - Designates who can use GM-only commands
 - Must be a Discord Admin to set this
 
 ### Player Role
 ```
-/setup playerrole [role]
+/setup player-role [role]
 ```
 - Designates who can create characters and participate
 - Must be a Discord Admin to set this
@@ -44,7 +44,7 @@ After installing PlayByPostBot, follow these steps to configure it for your serv
 ## 4. Set Up AI Features (Optional)
 
 ```
-/setup openai set_api_key [api_key]
+/setup openai set-api-key [api_key]
 ```
 - Required for story recaps and rules questions
 - Get an API key from OpenAI
@@ -54,11 +54,11 @@ After installing PlayByPostBot, follow these steps to configure it for your serv
 If you are using a non-generic system like Fate or Traveller, you can customize the skills that new characters get.
 
 ```
-/setup defaultskills [skill1:0, skill2:0, skill3:1]
+/setup default-skills [skill1:0, skill2:0, skill3:1]
 ```
 or
 ```
-/setup defaultskillsfile [.txt file]
+/setup default-skills-file [.txt file]
 ```
 
 ## 6. Check Your Configuration
@@ -70,7 +70,7 @@ Shows all current server settings and statistics.
 
 ## Next Steps
 
-- Create your first character: `/character create pc [name]`
+- Create your first character: `/char create pc [name]`
 - Create a scene: `/scene create [name]`
 - Start playing!
 
