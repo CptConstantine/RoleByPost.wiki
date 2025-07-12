@@ -1,6 +1,6 @@
 # Character Management
 
-PlayByPostBot provides robust character management features:
+RoleByPost provides robust character management features:
 
 - Create, edit, and view player characters (PCs) and non-player characters (NPCs).
 - Set active characters for easy dice rolling and narration.
@@ -8,14 +8,14 @@ PlayByPostBot provides robust character management features:
 - System-specific fields and validation (e.g., Fate aspects, Traveller skills).
 
 **Commands:**
-- `/character create pc [name] [owner]`
-- `/character create npc [name] [owner]` (GM only)
-- `/character sheet [char_name]`
-- `/character list`
-- `/character delete [char_name]`
-- `/character transfer [char_name] [new_owner]` (GM only)
-- `/character switch [char_name]`
-- `/character setavatar [avatar_url] [char_name]`
+- `/char create pc [name] [owner]`
+- `/char create npc [name] [owner]` (GM only)
+- `/char sheet [char_name]`
+- `/char list`
+- `/char delete [char_name]`
+- `/char transfer [char_name] [new_owner]` (GM only)
+- `/char switch [char_name]`
+- `/char set-avatar [avatar_url] [char_name]`
 
 # Scene Management
 
@@ -33,14 +33,14 @@ Scenes help organize your game into manageable encounters or locations:
 - `/scene rename [current_name] [new_name]` (GM only)
 - `/scene delete [scene_name]` (GM only)
 - `/scene view [scene_name]`
-- `/scene addnpc [npc_name] [scene_name]` (GM only)
-- `/scene removenpc [npc_name] [scene_name]` (GM only)
+- `/scene add-npc [npc_name] [scene_name]` (GM only)
+- `/scene remove-npc [npc_name] [scene_name]` (GM only)
 - `/scene pin` (GM only)
-- `/scene off` (GM only)
+- `/scene unpin` (GM only)
 
 # Dice Rolling
 
-PlayByPostBot supports flexible dice rolling:
+RoleByPost supports flexible dice rolling:
 
 - Standard dice notation (`2d6+3`) and Fate/Fudge dice (`4df+1`).
 - System-specific UI for modifying rolls with skills and attributes.
@@ -53,7 +53,7 @@ PlayByPostBot supports flexible dice rolling:
 
 # Character Speech and Narration
 
-PlayByPostBot provides immersive character speech and GM narration through special message prefixes.
+RoleByPost provides immersive character speech and GM narration through special message prefixes.
 
 ## Character Speech
 
@@ -105,7 +105,7 @@ npc::Mysterious Stranger::Hooded Figure::*whispers* Meet me at midnight...
 
 # Initiative Management
 
-PlayByPostBot supports flexible initiative systems for managing turn order in combat or structured scenes.
+RoleByPost supports flexible initiative systems for managing turn order in combat or structured scenes.
 
 ## Initiative Types
 
@@ -123,29 +123,29 @@ PlayByPostBot supports flexible initiative systems for managing turn order in co
 
 ### Starting Initiative
 ```
-/initiative start [type] [scene]
+/init start [type] [scene]
 ```
 - `type` - `generic` or `popcorn` (uses server default if not specified)
 - `scene` - Optional scene name (uses active scene if not specified)
 
 ### Managing Participants
 ```
-/initiative add [name]
-/initiative remove [name]
+/init add-char [name]
+/init remove-char [name]
 ```
 - Add/remove PCs and NPCs from initiative
 - Names autocomplete from available characters
 
 ### Ending Initiative
 ```
-/initiative end
+/init end
 ```
 - Ends initiative in the current channel
 - Clears all turn order data
 
 ### Configuration
 ```
-/initiative default [type]
+/init set-default [type]
 ```
 - Sets the default initiative type for the server
 - GM only command
@@ -160,7 +160,7 @@ The initiative tracker displays:
 
 # Channel Management
 
-PlayByPostBot's channel management system helps organize your Discord server for optimal play-by-post gaming.
+RoleByPost's channel management system helps organize your Discord server for optimal play-by-post gaming.
 
 ## Channel Types
 
@@ -195,7 +195,7 @@ PlayByPostBot's channel management system helps organize your Discord server for
 
 # Reminders
 
-PlayByPostBot provides comprehensive reminder systems to keep your play-by-post games active and engaging.
+RoleByPost provides comprehensive reminder systems to keep your play-by-post games active and engaging.
 
 ## Manual Reminders
 
@@ -226,7 +226,7 @@ PlayByPostBot provides comprehensive reminder systems to keep your play-by-post 
 
 ### Configure Auto-Reminders
 ```
-/reminder setauto [enabled] [delay]
+/reminder set-auto [enabled] [delay]
 ```
 - Automatically remind users when mentioned
 - Only triggers if they haven't posted since mention
@@ -234,7 +234,7 @@ PlayByPostBot provides comprehensive reminder systems to keep your play-by-post 
 
 ### Check Status
 ```
-/reminder autostatus
+/reminder auto-status
 ```
 - View current auto-reminder settings
 - See who's opted out
@@ -242,7 +242,7 @@ PlayByPostBot provides comprehensive reminder systems to keep your play-by-post 
 
 ### User Opt-Out
 ```
-/reminder autooptout [opt_out]
+/reminder auto-opt-out [opt_out]
 ```
 - Players can opt out of automatic reminders
 - Set to `false` to opt back in
