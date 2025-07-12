@@ -7,11 +7,11 @@ The Generic system provides basic functionality suitable for any RPG:
 - Flexible initiative management.
 
 **Commands:**
-- `/setup genericdice [base_dice]` (GM only)
+- `/setup generic-dice [base_dice]` (GM only)
 
 # Fate RPG System
 
-PlayByPostBot fully supports Fate Core/Condensed/Accelerated:
+RoleByPost fully supports Fate Core/Condensed/Accelerated:
 
 - Aspects, skills, stunts, stress, and consequences.
 - Interactive aspect management (scene, game, zone aspects).
@@ -19,10 +19,6 @@ PlayByPostBot fully supports Fate Core/Condensed/Accelerated:
 
 **Commands:**
 - `/fate scene aspects`
-- `/fate extra create [extra_type] [name]`
-- `/fate extra delete [extra_name]`
-- `/fate extra view [extra_name]`
-- `/fate extra list [extra_type]`
 
 # Mongoose Traveller 2e RPG System
 
