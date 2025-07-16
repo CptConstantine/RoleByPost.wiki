@@ -42,8 +42,7 @@ Complete reference of all PlayByPostBot commands organized by category.
 | `/char delete [name]` | Delete character | Owner/GM |
 | `/char switch [name]` | Set active character | Owner |
 | `/char transfer [name] [user]` | Transfer character | GM |
-| `/char set-avatar [url] [file] [name]` | Set character avatar | Owner |
-| `/char narration` | Narration help | Any |
+| `/char set-avatar [name] [url] [file]` | Set character avatar | Owner |
 
 ## Entity and Relationship Commands
 
@@ -154,7 +153,10 @@ Additional roll parameters for '/roll ...' commands
 |---------|-------------|------------|
 | `/setup generic-dice [dice]` | Set base dice formula | GM |
 
-## Narration Prefixes
+## Narration
+| Command | Description | Permission |
+|---------|-------------|------------|
+| `right-click -> Edit Narration` | Edit or delete a narrated message | Any |
 
 ### Message Prefixes
 | Prefix | Description | Permission |
