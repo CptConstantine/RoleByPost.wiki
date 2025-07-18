@@ -10,12 +10,14 @@ RoleByPost provides robust character management features:
 **Commands:**
 - `/char create pc [name] [owner]`
 - `/char create npc [name] [owner]` (GM only)
+- `/char create companion [name] [owner]`
 - `/char sheet [char_name]`
 - `/char list`
 - `/char delete [char_name]`
 - `/char transfer [char_name] [new_owner]` (GM only)
 - `/char switch [char_name]`
 - `/char set-avatar [avatar_url] [char_name]`
+- `/char set-nickname [full_char_name] [nickname]`
 
 # Scene Management
 
@@ -49,7 +51,7 @@ RoleByPost supports flexible dice rolling:
 **Commands:**
 - `/roll check [roll_parameters]`
 - `/roll custom`
-- `/roll request [chars_to_roll] [roll_parameters] [difficulty]` (GM only)
+- `/roll request [chars_to_roll] [roll_parameters] [difficulty]`
 
 # Character Speech and Narration
 
@@ -67,7 +69,7 @@ pc::Your character's message here
 
 ### Speaking as a Specific Character
 ```
-pc::Character Name::Message content
+Character Name::Message content
 ```
 - Speak as any character you control
 - Includes companions and controlled entities
@@ -76,31 +78,37 @@ pc::Character Name::Message content
 ### Examples
 ```
 pc::Hello everyone, I'm ready for adventure!
-pc::Sir Reginald::I draw my sword and charge!
-pc::Fluffy the Cat::*meows menacingly*
+Sir Reginald::I draw my sword and charge!
+Fluffy the Cat::*meows menacingly*
 ```
 
 ## NPC Speech (GM Only)
 
 ### Speaking as NPCs
 ```
-npc::NPC Name::Message content
+NPC Name::Message content
 ```
 - Speak as any NPC
-- Creates temporary NPC if doesn't exist
 - Uses NPC avatar if available
 
 ### Using Aliases
+Include an alias after the name to use the alias as a display name.
 ```
-npc::NPC Name::Alias::Message content
+Name::Alias::Message content
 ```
 - Display custom name for this message
 - Useful for disguises or alternate identities
 
-### Examples
+#### Examples
 ```
-npc::Tavern Keeper::Welcome to the Prancing Pony!
-npc::Mysterious Stranger::Hooded Figure::*whispers* Meet me at midnight...
+Mysterious Stranger::Hooded Figure::*whispers* Meet me at midnight...
+McLich-Face::Creepy Wizard::I sell bones...
+```
+
+### On-the-Fly NPCs
+Use the `npc::` prefix if you want to speak as an NPC that hasn't been created.
+```
+npc::Random Bartender::Hello! What'll ya have?
 ```
 
 # Initiative Management
@@ -165,8 +173,8 @@ RoleByPost's channel management system helps organize your Discord server for op
 ## Channel Types
 
 ### In-Character (IC)
-- **Allows:** Character speech, narration, dice rolls
-- **Restricts:** Administrative commands, setup commands
+- **Allows:** Character speech, narration, recaps
+- **Restricts:** All other commands
 
 ### Out-of-Character (OOC)
 - **Allows:** All commands except narration
@@ -175,7 +183,7 @@ RoleByPost's channel management system helps organize your Discord server for op
 - Currently a placeholder. Set permissions manually in Discord
 
 ### Unrestricted
-- **Allows:** All commands and narration
+- **Allows:** Everything
 
 ## Configuration Commands
 
