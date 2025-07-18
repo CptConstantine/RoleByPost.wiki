@@ -3,6 +3,7 @@
 After installing PlayByPostBot, follow these steps to configure it for your server:
 
 ## 1. Set Up Roles
+You must setup these roles to gain access to all other commands. You must be an admin to use setup roles.
 
 ### GM Role
 ```
@@ -48,6 +49,7 @@ After installing PlayByPostBot, follow these steps to configure it for your serv
 ```
 - Required for story recaps and rules questions
 - Get an API key from OpenAI
+- Remove your api key at any time with `/setup openai remove-api-key` which will disable all ai powered commands
 
 ## 5. Configure Default Skills (Optional)
 
