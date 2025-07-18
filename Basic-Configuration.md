@@ -49,7 +49,7 @@ You must setup these roles to gain access to all other commands. You must be an 
 ```
 - Required for story recaps and rules questions
 - Get an API key from OpenAI
-- Remove your api key at any time with `/setup openai remove-api-key` which will disable all ai powered commands
+- Remove your api key at any time with `/setup openai remove-api-key` which will disable all AI powered commands
 
 ## 5. Configure Default Skills (Optional)
 
